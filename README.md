@@ -4,7 +4,7 @@ A block cipher published in C source code form by anonymous FTP upload around Ju
 A comment suggests that it is of Iraqi origin. However, like the S-1 block cipher, it is generally regarded as a hoax, although of lesser quality than S-1.
 
 
-Source code downloaded from [http://www.mavi1.org/web_security/cryptography/ibc/ (archived)](https://web.archive.org/web/20101027220132/http://www.mavi1.org/web_security/cryptography/ibc/)
+Source code downloaded from [http://www.mavi1.org/web_security/cryptography/ibc/](https://web.archive.org/web/20101027220132/http://www.mavi1.org/web_security/cryptography/ibc/) (archived)
 
 ## Usage
 
